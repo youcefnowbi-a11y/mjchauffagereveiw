@@ -366,3 +366,6 @@ Ce projet est sous licence **MIT**. Voir le fichier [LICENSE](LICENSE) pour plus
 **Développé avec ❤️ pour MJ CHAUFFAGE**
 
 *Site web moderne, performant et sécurisé pour le leader des équipements de chauffage en Algérie.*
+
+
+Trigger CodeRabbit review test at 2025-10-28 19:12:46.
